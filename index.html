@@ -1,0 +1,81 @@
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Clara! 🎂</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+
+    <!-- ===== PÁGINA 1: ENTRADA ===== -->
+    <div id="page1" class="page active">
+    <div class="bubbles" id="bubbles"></div>
+
+    <div class="entry-card">
+        <div class="cake-emoji">🎂</div>
+        <h1 class="entry-title">Tem uma surpresa<br>pra você!</h1>
+        <p class="entry-sub">Clique no botão para descobrir 🎁</p>
+
+        <div class="photo-frame-entry">
+        <img src="CLARA.png" alt="Clara" class="entry-photo">
+        <div class="photo-ring"></div>
+        </div>
+
+        <button class="btn-surprise" onclick="goToPage2()">
+        🎉 Abrir Surpresa!
+        </button>
+    </div>
+    </div>
+
+    <!-- ===== PÁGINA 2: PARABÉNS ===== -->
+    <div id="page2" class="page">
+    <canvas id="fireworks"></canvas>
+    <div class="stars" id="stars"></div>
+
+    <div class="celebration-card">
+        <div class="balloons">🎈🎈🎈</div>
+
+        <h1 class="parabens-title">Feliz<br>Aniversário!</h1>
+        <h2 class="name-title">Clara! 🌟</h2>
+
+        <div class="photo-wrapper">
+        <div class="photo-glow"></div>
+        <img src="CLARA2.png" alt="Clara" class="celebration-photo">
+        <div class="sparkle s1">✨</div>
+        <div class="sparkle s2">⭐</div>
+        <div class="sparkle s3">✨</div>
+        <div class="sparkle s4">🌟</div>
+        </div>
+
+        <div class="message-box">
+        <p class="message-text">
+            PARABÉNS, MEU AMOR! Que Deus te abençoe muito e te dê muitas graças. Meu amor, saiba que você é muito especial para mim, você é um exemplo de mulher e de pessoa. Sou muito feliz por ter você na minha vida e, a cada dia que passa, sou mais feliz ainda. Te amo! 
+        </p>
+        </div>
+
+        <div class="music-player">
+        <div class="music-info">
+            <span class="music-icon" id="musicIcon">▶</span>
+            <div>
+            <p class="music-title">Parabéns pra Você</p>
+            <p class="music-artist">Xuxa</p>
+            </div>
+        </div>
+        <button class="btn-play" id="btnPlay" onclick="toggleMusic()">
+            ▶ Tocar Música
+        </button>
+
+        <audio id="musicPlayer" loop>
+            <source src="Xuxa - Parabéns da Xuxa (Xou da Xuxa - Áudio Oficial) [P52crWWUnOw].mp3" type="audio/mpeg" contros autoplay>
+        </audio>
+        </div>
+
+        <button class="btn-voltar" onclick="goToPage1()">← Voltar</button>
+    </div>
+    </div>
+
+    <script src="CLARA.js"></script>
+    </body>
+    </html>
